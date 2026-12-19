@@ -1,0 +1,12 @@
+.git
+**/node_modules
+**/.next
+**/.open-next
+**/__pycache__
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
+backend/local_data.json
+backend/local_meals.json
+backend/local_shopping.json

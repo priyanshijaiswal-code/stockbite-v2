@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+!.env.local.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
+**/node_modules/
+**/.next/
+**/.open-next/
+**/.wrangler/
+**/__pycache__/
+backend/local_*.json
