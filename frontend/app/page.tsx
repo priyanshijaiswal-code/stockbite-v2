@@ -210,7 +210,7 @@ export default function StockBiteV2() {
         showToast(`Added ${form.name} to ${form.storage_zone}`);
         loadDashboard();
       } else {
-        const error = await res.json().catch(() => null);
+        const error = (await res.json().catch(() => null)) as { detail?: string } | null;
         showToast(error?.detail || "Could not save this item");
       }
     } catch {
@@ -308,7 +308,7 @@ export default function StockBiteV2() {
       showToast(`${meal.title} marked as cooked`);
       loadDashboard();
     } else {
-      const error = await res.json().catch(() => null);
+      const error = (await res.json().catch(() => null)) as { detail?: string } | null;
       showToast(error?.detail || "Not enough inventory");
     }
   };
