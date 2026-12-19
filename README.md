@@ -1,6 +1,6 @@
-# StockBite V2 — Pantry, Fridge & Kitchen Manager
+# StockBite  — Pantry, Fridge & Kitchen Manager
 
-Inspired by **KitchenPal**, StockBite V2 is a real-world inventory, expiry tracking, waste logging, meal planning, and auto-reorder app for homes, cafes, and quick-service kitchens.
+Inspired by **KitchenPal**, StockBite  is a real-world inventory, expiry tracking, waste logging, meal planning, and auto-reorder app for homes, cafes, and quick-service kitchens.
 
 ## Live Deployment
 - **Frontend:** https://frontend-production-d718ce27.up.railway.app
